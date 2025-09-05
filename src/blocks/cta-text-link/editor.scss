@@ -1,0 +1,172 @@
+// Editor-specific styles for CTA Text Link block
+.wp-block-xgenious-cta-text-link {
+    .xgcta-textlink-container {
+        border: 2px dashed #ddd;
+        position: relative;
+        
+        &:hover {
+            border-color: #999;
+        }
+        
+        // Editor-specific hover states for editable elements
+        .xgcta-textlink-title {
+            border: 1px dashed transparent;
+            padding: 4px;
+            border-radius: 2px;
+            
+            &:hover, &:focus {
+                border-color: #007cba;
+                background: rgba(0, 124, 186, 0.1);
+            }
+        }
+        
+        .xgcta-textlink-description {
+            border: 1px dashed transparent;
+            padding: 4px;
+            border-radius: 2px;
+            
+            &:hover, &:focus {
+                border-color: #007cba;
+                background: rgba(0, 124, 186, 0.1);
+            }
+        }
+        
+        // Links in editor should not be clickable
+        .xgcta-textlink-links {
+            .xgcta-textlink-link {
+                pointer-events: none;
+                position: relative;
+                
+                &::before {
+                    content: '✏️ Edit in sidebar';
+                    position: absolute;
+                    top: -25px;
+                    left: 0;
+                    background: #333;
+                    color: white;
+                    padding: 2px 6px;
+                    border-radius: 3px;
+                    font-size: 10px;
+                    white-space: nowrap;
+                    opacity: 0;
+                    transition: opacity 0.3s;
+                    pointer-events: none;
+                    z-index: 10;
+                    font-weight: normal;
+                }
+                
+                &:hover::before {
+                    opacity: 1;
+                }
+            }
+        }
+        
+        // Visual indicator for border position
+        &::after {
+            content: '';
+            position: absolute;
+            background: rgba(102, 126, 234, 0.3);
+            pointer-events: none;
+            
+            // Default left border indicator
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+        }
+        
+        // Border position indicators
+        &[data-border-position="right"]::after {
+            left: auto;
+            right: 0;
+        }
+        
+        &[data-border-position="top"]::after {
+            width: 100%;
+            height: 4px;
+            left: 0;
+            top: 0;
+        }
+        
+        &[data-border-position="bottom"]::after {
+            width: 100%;
+            height: 4px;
+            left: 0;
+            top: auto;
+            bottom: 0;
+        }
+    }
+    
+    // Inspector controls styling
+    .components-panel__body {
+        .components-color-palette {
+            margin-bottom: 15px;
+        }
+        
+        .components-range-control {
+            margin-bottom: 15px;
+        }
+        
+        // Link management styling
+        .xgcta-link-item {
+            background: #f8f9fa;
+            border: 1px solid #e1e3e6;
+            border-radius: 4px;
+            padding: 12px;
+            margin-bottom: 10px;
+            
+            &:hover {
+                border-color: #007cba;
+            }
+            
+            h4 {
+                margin: 0 0 8px 0;
+                font-size: 13px;
+                font-weight: 600;
+                color: #1e1e1e;
+            }
+        }
+        
+        // Spacing controls
+        .xgcta-spacing-control {
+            h4 {
+                margin: 15px 0 8px 0;
+                font-size: 13px;
+                font-weight: 600;
+                color: #1e1e1e;
+            }
+        }
+    }
+}
+
+// Block inserter preview
+.block-editor-block-preview__content {
+    .wp-block-xgenious-cta-text-link {
+        .xgcta-textlink-container {
+            transform: scale(0.9);
+            transform-origin: top left;
+            margin: 10px 0;
+        }
+    }
+}
+
+// Layout preview in links settings
+.xgcta-textlink-links {
+    &--horizontal {
+        .xgcta-textlink-link {
+            margin-right: 10px;
+            margin-bottom: 5px;
+        }
+    }
+    
+    &--vertical {
+        .xgcta-textlink-link {
+            display: block;
+            margin-bottom: 8px;
+            
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+    }
+}

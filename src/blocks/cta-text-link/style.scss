@@ -1,0 +1,177 @@
+// CTA Text Link Styles with xgcta-textlink prefix to prevent conflicts
+.xgcta-textlink-container {
+    background: #f8f9fa;
+    border-left: 4px solid #667eea;
+    padding: 20px 25px;
+    margin: 40px 0;
+    font-family: inherit;
+    position: relative;
+    
+    // Title styling
+    .xgcta-textlink-title {
+        color: #333;
+        font-size: 18px;
+        margin: 0 0 8px 0;
+        font-weight: 600;
+        line-height: 1.4;
+        padding: 0;
+    }
+    
+    // Description styling
+    .xgcta-textlink-description {
+        color: #666;
+        font-size: 15px;
+        margin: 0 0 12px 0;
+        line-height: 1.5;
+        
+        p {
+            margin: 0 0 8px 0;
+            color: inherit;
+            
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+        
+        // Highlight styling using CSS custom property
+        .xgcta-textlink-amount {
+            color: var(--highlight-color, #667eea);
+            font-weight: 700;
+        }
+        
+        // Support for span elements with amount class
+        span.xgcta-textlink-amount {
+            color: var(--highlight-color, #667eea);
+            font-weight: 700;
+        }
+    }
+    
+    // Links container
+    .xgcta-textlink-links {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0;
+        padding: 0;
+        
+        // Horizontal layout (default)
+        &--horizontal {
+            flex-direction: row;
+            gap: var(--links-gap, 20px);
+        }
+        
+        // Vertical layout
+        &--vertical {
+            flex-direction: column;
+            gap: var(--links-gap, 20px);
+            align-items: flex-start;
+        }
+        
+        // Individual link styling
+        .xgcta-textlink-link {
+            color: var(--link-color, #667eea);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: inherit;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: all 0.3s ease;
+            position: relative;
+            margin: 0;
+            padding: 0;
+            line-height: 1.4;
+            
+            &:hover {
+                color: var(--link-hover-color, #764ba2);
+                transform: translateX(3px);
+                text-decoration: none;
+            }
+            
+            &:focus {
+                outline: 2px solid rgba(102, 126, 234, 0.3);
+                outline-offset: 2px;
+                border-radius: 2px;
+            }
+        }
+        
+        // Arrow styling when enabled
+        &--with-arrows {
+            .xgcta-textlink-link {
+                &::after {
+                    content: '→';
+                    transition: transform 0.3s ease;
+                    margin-left: 2px;
+                }
+                
+                &:hover::after {
+                    transform: translateX(3px);
+                }
+            }
+        }
+    }
+}
+
+// Responsive design
+@media (max-width: 768px) {
+    .xgcta-textlink-container {
+        padding: 15px 20px;
+        margin: 30px 0;
+        
+        .xgcta-textlink-title {
+            font-size: 16px;
+        }
+        
+        .xgcta-textlink-description {
+            font-size: 14px;
+        }
+        
+        .xgcta-textlink-links {
+            // Force vertical layout on mobile for better UX
+            &--horizontal {
+                flex-direction: column;
+                gap: 15px;
+                align-items: flex-start;
+            }
+            
+            .xgcta-textlink-link {
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .xgcta-textlink-container {
+        padding: 12px 15px;
+        margin: 20px 0;
+        
+        .xgcta-textlink-title {
+            font-size: 15px;
+        }
+        
+        .xgcta-textlink-description {
+            font-size: 13px;
+        }
+        
+        .xgcta-textlink-links {
+            .xgcta-textlink-link {
+                font-size: 13px;
+            }
+        }
+    }
+}
+
+// Ensure the block container doesn't interfere
+.wp-block-xgenious-cta-text-link {
+    .xgcta-textlink-container {
+        // All styles are already scoped above
+    }
+}
+
+// Support for different border positions
+.xgcta-textlink-container {
+    border: none; // Reset default border
+    
+    // Border will be applied via inline styles in JavaScript
+    // This ensures dynamic border positioning works correctly
+}

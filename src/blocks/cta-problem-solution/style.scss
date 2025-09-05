@@ -1,0 +1,341 @@
+// CTA Problem Solution Block - Frontend Styles
+// Scoped with xgcta- prefix to prevent theme conflicts
+
+.xgcta-problem-solution {
+    // Reset any theme defaults that might interfere
+    * {
+        box-sizing: border-box;
+    }
+    
+    // Base container styles
+    padding: 20px;
+    border-radius: 12px;
+    background: linear-gradient(to right, #f5f7fa 0%, #c3cfe2 100%);
+    margin: 20px 0;
+    position: relative;
+    
+    // Problem Solution Content Container
+    .xgcta-problem-solution-content {
+        width: 100%;
+        
+        // Main comparison container
+        .xgcta-comparison {
+            display: grid;
+            gap: 20px;
+            margin-bottom: 30px;
+            
+            // Default side by side layout
+            &.xgcta-layout-sidebyside {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            // Stacked layout
+            &.xgcta-layout-stacked {
+                grid-template-columns: 1fr;
+            }
+            
+            // Problem Box
+            .xgcta-problem-box {
+                background: rgba(255, 107, 107, 0.1);
+                border: 2px dashed #ff6b6b;
+                border-radius: 12px;
+                padding: 20px;
+                position: relative;
+                
+                .xgcta-problem-header {
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 15px;
+                    
+                    .xgcta-problem-icon {
+                        font-size: 24px;
+                        margin-right: 10px;
+                        color: #ff6b6b;
+                    }
+                    
+                    .xgcta-problem-title {
+                        color: #ff6b6b;
+                        font-size: 18px;
+                        font-weight: 600;
+                        margin: 0;
+                        line-height: 1.3;
+                    }
+                }
+                
+                .xgcta-problem-items {
+                    .xgcta-problem-item {
+                        color: #555555;
+                        font-size: 14px;
+                        margin: 8px 0;
+                        line-height: 1.4;
+                        position: relative;
+                        
+                        // Remove any theme paragraph margins
+                        p {
+                            margin: 0 !important;
+                            padding: 0 !important;
+                            color: inherit !important;
+                        }
+                    }
+                }
+            }
+            
+            // Solution Box
+            .xgcta-solution-box {
+                background: rgba(76, 175, 80, 0.1);
+                border: 2px solid #4caf50;
+                border-radius: 12px;
+                padding: 20px;
+                position: relative;
+                
+                .xgcta-solution-header {
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 15px;
+                    
+                    .xgcta-solution-icon {
+                        font-size: 24px;
+                        margin-right: 10px;
+                        color: #4caf50;
+                    }
+                    
+                    .xgcta-solution-title {
+                        color: #4caf50;
+                        font-size: 18px;
+                        font-weight: 600;
+                        margin: 0;
+                        line-height: 1.3;
+                    }
+                }
+                
+                .xgcta-solution-items {
+                    .xgcta-solution-item {
+                        color: #555555;
+                        font-size: 14px;
+                        margin: 8px 0;
+                        line-height: 1.4;
+                        position: relative;
+                        
+                        // Remove any theme paragraph margins
+                        p {
+                            margin: 0 !important;
+                            padding: 0 !important;
+                            color: inherit !important;
+                        }
+                    }
+                }
+            }
+        }
+        
+        // CTA Section
+        .xgcta-cta-section {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 30px;
+            
+            .xgcta-cta-title {
+                color: #333333;
+                font-size: 24px;
+                font-weight: 600;
+                margin: 0 0 15px 0;
+                line-height: 1.3;
+            }
+            
+            .xgcta-cta-button {
+                display: inline-block !important;
+                padding: 12px 30px;
+                background-color: #667eea;
+                color: #ffffff !important;
+                text-decoration: none !important;
+                border-radius: 8px;
+                font-weight: 600;
+                font-size: 14px;
+                border: none;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                line-height: 1.4;
+                
+                &:hover,
+                &:focus,
+                &:active,
+                &:visited {
+                    color: #ffffff !important;
+                    text-decoration: none !important;
+                    opacity: 0.9;
+                    transform: translateY(-1px);
+                }
+            }
+        }
+    }
+    
+    // Layout variations
+    &.xgcta-problem-solution-sidebyside {
+        .xgcta-comparison {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+    
+    &.xgcta-problem-solution-stacked {
+        .xgcta-comparison {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+// WordPress block wrapper
+.wp-block-xgenious-cta-problem-solution {
+    // Remove any default WordPress block margins/padding that might interfere
+    margin: 0;
+    padding: 0;
+    
+    // Ensure our styles take precedence over theme styles
+    .xgcta-problem-solution {
+        position: relative;
+        z-index: 1;
+    }
+}
+
+// Additional specificity to override stubborn theme styles
+body .wp-block-xgenious-cta-problem-solution .xgcta-problem-solution {
+    .xgcta-problem-item,
+    .xgcta-solution-item {
+        p {
+            margin: 0 !important;
+            padding: 0 !important;
+            color: inherit !important;
+            background: none !important;
+            border: none !important;
+        }
+    }
+    
+    .xgcta-cta-button {
+        display: inline-block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+}
+
+// Mobile responsive design
+@media (max-width: 768px) {
+    .xgcta-problem-solution {
+        padding: 15px;
+        
+        .xgcta-problem-solution-content {
+            .xgcta-comparison {
+                // Force stacked layout on mobile
+                grid-template-columns: 1fr !important;
+                gap: 15px;
+                margin-bottom: 20px;
+                
+                .xgcta-problem-box,
+                .xgcta-solution-box {
+                    padding: 15px;
+                    
+                    .xgcta-problem-header,
+                    .xgcta-solution-header {
+                        margin-bottom: 12px;
+                        
+                        .xgcta-problem-title,
+                        .xgcta-solution-title {
+                            font-size: 16px !important;
+                        }
+                        
+                        .xgcta-problem-icon,
+                        .xgcta-solution-icon {
+                            font-size: 20px;
+                        }
+                    }
+                    
+                    .xgcta-problem-items,
+                    .xgcta-solution-items {
+                        .xgcta-problem-item,
+                        .xgcta-solution-item {
+                            font-size: 13px !important;
+                            margin: 6px 0;
+                        }
+                    }
+                }
+            }
+            
+            .xgcta-cta-section {
+                padding: 15px;
+                margin-top: 20px;
+                
+                .xgcta-cta-title {
+                    font-size: 20px !important;
+                    margin-bottom: 12px;
+                }
+                
+                .xgcta-cta-button {
+                    padding: 10px 25px;
+                    font-size: 13px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .xgcta-problem-solution {
+        padding: 12px;
+        margin: 15px 0;
+        
+        .xgcta-problem-solution-content {
+            .xgcta-comparison {
+                gap: 12px;
+                margin-bottom: 15px;
+                
+                .xgcta-problem-box,
+                .xgcta-solution-box {
+                    padding: 12px;
+                    
+                    .xgcta-problem-header,
+                    .xgcta-solution-header {
+                        flex-direction: column;
+                        align-items: flex-start;
+                        gap: 8px;
+                        margin-bottom: 10px;
+                        
+                        .xgcta-problem-title,
+                        .xgcta-solution-title {
+                            font-size: 15px !important;
+                        }
+                        
+                        .xgcta-problem-icon,
+                        .xgcta-solution-icon {
+                            font-size: 18px;
+                            margin-right: 0;
+                        }
+                    }
+                    
+                    .xgcta-problem-items,
+                    .xgcta-solution-items {
+                        .xgcta-problem-item,
+                        .xgcta-solution-item {
+                            font-size: 12px !important;
+                            margin: 5px 0;
+                        }
+                    }
+                }
+            }
+            
+            .xgcta-cta-section {
+                padding: 12px;
+                
+                .xgcta-cta-title {
+                    font-size: 18px !important;
+                    margin-bottom: 10px;
+                }
+                
+                .xgcta-cta-button {
+                    padding: 10px 20px;
+                    font-size: 12px;
+                    width: 100%;
+                    max-width: 250px;
+                }
+            }
+        }
+    }
+}

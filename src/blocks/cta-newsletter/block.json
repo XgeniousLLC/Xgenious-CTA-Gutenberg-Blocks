@@ -1,0 +1,171 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "xgenious/cta-newsletter",
+    "version": "0.1.0",
+    "title": "Newsletter CTA",
+    "category": "xgenious-blocks",
+    "icon": "email",
+    "description": "A newsletter/action CTA block with gradient background and customizable elements",
+    "attributes": {
+        "icon": {
+            "type": "string",
+            "default": "🎯"
+        },
+        "showIcon": {
+            "type": "boolean",
+            "default": true
+        },
+        "iconSize": {
+            "type": "number",
+            "default": 48
+        },
+        "title": {
+            "type": "string",
+            "default": "Capture Your Share of the <span class=\"xgcta-newsletter-amount\">$20 Billion</span> Market"
+        },
+        "titleColor": {
+            "type": "string",
+            "default": "#2d3436"
+        },
+        "titleFontSize": {
+            "type": "number",
+            "default": 26
+        },
+        "highlightColor": {
+            "type": "string",
+            "default": "#d63031"
+        },
+        "description": {
+            "type": "string",
+            "default": "<p>Get instant access to our platform launch toolkit and start building your on-demand service empire in the Middle East.</p>"
+        },
+        "descriptionColor": {
+            "type": "string",
+            "default": "#636e72"
+        },
+        "descriptionFontSize": {
+            "type": "number",
+            "default": 16
+        },
+        "buttonText": {
+            "type": "string",
+            "default": "📅 Book a Meeting"
+        },
+        "buttonUrl": {
+            "type": "string",
+            "default": "#"
+        },
+        "buttonBackgroundColor": {
+            "type": "string",
+            "default": "#2d3436"
+        },
+        "buttonTextColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "buttonHoverColor": {
+            "type": "string",
+            "default": "#000000"
+        },
+        "buttonFontSize": {
+            "type": "number",
+            "default": 17
+        },
+        "buttonPadding": {
+            "type": "object",
+            "default": {
+                "top": 16,
+                "right": 40,
+                "bottom": 16,
+                "left": 40
+            }
+        },
+        "showAltLinks": {
+            "type": "boolean",
+            "default": true
+        },
+        "altLinksText": {
+            "type": "string",
+            "default": "Or explore:"
+        },
+        "altLinks": {
+            "type": "array",
+            "default": [
+                {
+                    "text": "Mobile Solutions",
+                    "url": "#",
+                    "id": 1
+                },
+                {
+                    "text": "Monetization Models",
+                    "url": "#",
+                    "id": 2
+                }
+            ]
+        },
+        "altLinksColor": {
+            "type": "string",
+            "default": "#636e72"
+        },
+        "altLinkItemColor": {
+            "type": "string",
+            "default": "#2d3436"
+        },
+        "altLinksFontSize": {
+            "type": "number",
+            "default": 14
+        },
+        "backgroundColor": {
+            "type": "string",
+            "default": "#ffeaa7"
+        },
+        "backgroundGradient": {
+            "type": "string",
+            "default": "linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%)"
+        },
+        "useGradient": {
+            "type": "boolean",
+            "default": true
+        },
+        "borderRadius": {
+            "type": "number",
+            "default": 10
+        },
+        "paddingTop": {
+            "type": "number",
+            "default": 35
+        },
+        "paddingRight": {
+            "type": "number",
+            "default": 35
+        },
+        "paddingBottom": {
+            "type": "number",
+            "default": 35
+        },
+        "paddingLeft": {
+            "type": "number",
+            "default": 35
+        },
+        "marginTop": {
+            "type": "number",
+            "default": 40
+        },
+        "marginBottom": {
+            "type": "number",
+            "default": 40
+        },
+        "textAlign": {
+            "type": "string",
+            "default": "center"
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "textdomain": "xgcta",
+    "editorScript": "file:../../../build/cta-newsletter/index.js",
+    "editorStyle": "file:../../../build/cta-newsletter/index.css",
+    "style": "file:../../../build/cta-newsletter/style-index.css"
+}

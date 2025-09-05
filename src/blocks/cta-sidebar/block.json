@@ -1,0 +1,156 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "xgenious/cta-sidebar",
+    "version": "0.1.0",
+    "title": "Sidebar CTA Card",
+    "category": "xgenious-blocks",
+    "icon": "megaphone",
+    "description": "A professional sidebar CTA card with badge, features list, and customization options",
+    "attributes": {
+        "badge": {
+            "type": "string",
+            "default": "Limited Offer"
+        },
+        "showBadge": {
+            "type": "boolean",
+            "default": true
+        },
+        "badgeColor": {
+            "type": "string",
+            "default": "#ff6b6b"
+        },
+        "badgeTextColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "icon": {
+            "type": "string",
+            "default": "🎯"
+        },
+        "showIcon": {
+            "type": "boolean",
+            "default": true
+        },
+        "title": {
+            "type": "string",
+            "default": "Tap into the <span class=\"xgcta-sidebar-value\">$20B</span> Market"
+        },
+        "titleColor": {
+            "type": "string",
+            "default": "#333333"
+        },
+        "valueColor": {
+            "type": "string",
+            "default": "#ff6b6b"
+        },
+        "description": {
+            "type": "string",
+            "default": "<p>Launch your on-demand platform in the Middle East today.</p>"
+        },
+        "descriptionColor": {
+            "type": "string",
+            "default": "#666666"
+        },
+        "features": {
+            "type": "array",
+            "default": [
+                {
+                    "text": "Ready-to-deploy platform solution",
+                    "id": 1
+                },
+                {
+                    "text": "Native iOS & Android apps",
+                    "id": 2
+                },
+                {
+                    "text": "Multiple monetization models",
+                    "id": 3
+                },
+                {
+                    "text": "24/7 technical support",
+                    "id": 4
+                }
+            ]
+        },
+        "showFeatures": {
+            "type": "boolean",
+            "default": true
+        },
+        "featuresColor": {
+            "type": "string",
+            "default": "#555555"
+        },
+        "checkmarkColor": {
+            "type": "string",
+            "default": "#4caf50"
+        },
+        "buttonText": {
+            "type": "string",
+            "default": "Start Your Platform Journey →"
+        },
+        "buttonUrl": {
+            "type": "string",
+            "default": "#"
+        },
+        "buttonBackgroundColor": {
+            "type": "string",
+            "default": "#667eea"
+        },
+        "buttonTextColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "buttonGradient": {
+            "type": "string",
+            "default": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+        },
+        "useButtonGradient": {
+            "type": "boolean",
+            "default": true
+        },
+        "buttonHoverColor": {
+            "type": "string",
+            "default": "#5a67d8"
+        },
+        "trustText": {
+            "type": "string",
+            "default": "Join 200+ successful platforms"
+        },
+        "showTrust": {
+            "type": "boolean",
+            "default": true
+        },
+        "trustColor": {
+            "type": "string",
+            "default": "#888888"
+        },
+        "backgroundColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "borderColor": {
+            "type": "string",
+            "default": "#e0e0e0"
+        },
+        "borderWidth": {
+            "type": "number",
+            "default": 2
+        },
+        "borderRadius": {
+            "type": "number",
+            "default": 10
+        },
+        "shadowIntensity": {
+            "type": "number",
+            "default": 0.05
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "textdomain": "xgcta",
+    "editorScript": "file:../../../build/cta-sidebar/index.js",
+    "editorStyle": "file:../../../build/cta-sidebar/index.css",
+    "style": "file:../../../build/cta-sidebar/style-index.css"
+}

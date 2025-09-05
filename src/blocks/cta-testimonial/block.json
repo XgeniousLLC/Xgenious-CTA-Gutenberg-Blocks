@@ -1,0 +1,111 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "xgenious/cta-testimonial",
+    "version": "0.1.0",
+    "title": "CTA Testimonial",
+    "category": "xgenious-blocks",
+    "icon": "format-quote",
+    "description": "A testimonial block with customizable quote, author info, and call-to-action.",
+    "attributes": {
+        "testimonialQuote": {
+            "type": "string",
+            "default": "This service has completely transformed our business."
+        },
+        "authorName": {
+            "type": "string",
+            "default": "Sarah Johnson"
+        },
+        "authorTitle": {
+            "type": "string",
+            "default": "CEO, TechStart Inc."
+        },
+        "authorImage": {
+            "type": "string",
+            "default": ""
+        },
+        "showAuthorImage": {
+            "type": "boolean",
+            "default": true
+        },
+        "quoteColor": {
+            "type": "string",
+            "default": "#333333"
+        },
+        "authorColor": {
+            "type": "string",
+            "default": "#666666"
+        },
+        "backgroundColor": {
+            "type": "string",
+            "default": "#f9f9f9"
+        },
+        "backgroundGradient": {
+            "type": "string",
+            "default": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+        },
+        "useGradient": {
+            "type": "boolean",
+            "default": false
+        },
+        "quoteFontSize": {
+            "type": "number",
+            "default": 18
+        },
+        "authorFontSize": {
+            "type": "number",
+            "default": 14
+        },
+        "borderRadius": {
+            "type": "number",
+            "default": 12
+        },
+        "padding": {
+            "type": "number",
+            "default": 30
+        },
+        "showQuoteIcon": {
+            "type": "boolean",
+            "default": true
+        },
+        "quoteIcon": {
+            "type": "string",
+            "default": "💬"
+        },
+        "ctaText": {
+            "type": "string",
+            "default": "Get Started Today"
+        },
+        "ctaUrl": {
+            "type": "string",
+            "default": ""
+        },
+        "showCTA": {
+            "type": "boolean",
+            "default": true
+        },
+        "ctaColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "ctaBackgroundColor": {
+            "type": "string",
+            "default": "#667eea"
+        },
+        "ctaBorderRadius": {
+            "type": "number",
+            "default": 8
+        },
+        "alignment": {
+            "type": "string",
+            "default": "center"
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "textdomain": "xgcta",
+    "editorScript": "file:../../../build/cta-testimonial/index.js",
+    "editorStyle": "file:../../../build/cta-testimonial/index.css",
+    "style": "file:../../../build/cta-testimonial/style-index.css"
+}

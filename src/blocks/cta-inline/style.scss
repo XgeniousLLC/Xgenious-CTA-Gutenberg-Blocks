@@ -1,0 +1,111 @@
+.cta-inline-box {
+    border-radius: 12px;
+    padding: 30px;
+    margin: 40px 0;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+
+    .cta-content {
+        flex: 1;
+    }
+
+    .cta-icon {
+        margin-bottom: 15px;
+        
+        span {
+            font-size: 48px;
+            display: inline-block;
+            animation: pulse 2s infinite;
+        }
+    }
+
+    @keyframes pulse {
+        0%, 100% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.05);
+        }
+    }
+
+    .cta-title {
+        font-size: 24px;
+        margin-bottom: 10px;
+        font-weight: 700;
+        line-height: 1.3;
+        
+        @media (min-width: 768px) {
+            font-size: 28px;
+        }
+    }
+
+    .highlight {
+        color: #ffd700;
+        font-weight: 800;
+    }
+
+    .cta-description {
+        font-size: 16px;
+        margin-bottom: 0;
+        opacity: 0.95;
+        line-height: 1.5;
+        
+        p {
+            margin: 0 0 10px 0;
+            color: inherit; // Inherit color from parent instead of overriding
+            
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+    }
+
+    .cta-buttons {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .cta-button {
+        padding: 12px 24px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 15px;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        border: none;
+        cursor: pointer;
+        min-width: 140px;
+        text-align: center;
+        
+        // Use CSS custom properties for dynamic colors
+        background-color: var(--button-bg, #ffffff);
+        color: var(--button-color, #333333);
+
+        &:hover {
+            background-color: var(--button-hover-bg, #f0f0f0);
+            color: var(--button-hover-color, #000000);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        &:focus {
+            outline: 2px solid rgba(255, 255, 255, 0.5);
+            outline-offset: 2px;
+        }
+        
+        @media (min-width: 768px) {
+            min-width: 160px;
+        }
+    }
+}

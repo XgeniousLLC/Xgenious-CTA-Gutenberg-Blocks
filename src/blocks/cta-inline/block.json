@@ -1,0 +1,81 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "xgenious/cta-inline",
+    "version": "0.1.0",
+    "title": "Inline CTA",
+    "category": "xgenious-blocks",
+    "icon": "megaphone",
+    "description": "An inline call-to-action block with gradient background",
+    "attributes": {
+        "title": {
+            "type": "string",
+            "default": "🎯 Ready to Launch Your Platform?"
+        },
+        "description": {
+            "type": "string",
+            "default": "<p>Capture your share of the $20 billion Middle East on-demand services market. Don't wait for tomorrow's competition.</p>"
+        },
+        "showIcon": {
+            "type": "boolean",
+            "default": true
+        },
+        "icon": {
+            "type": "string",
+            "default": "🎯"
+        },
+        "buttons": {
+            "type": "array",
+            "default": [
+                {
+                    "text": "🚀 Start Your Journey",
+                    "url": "#",
+                    "id": 1
+                }
+            ]
+        },
+        "backgroundColor": {
+            "type": "string",
+            "default": "#6366f1"
+        },
+        "backgroundGradient": {
+            "type": "string",
+            "default": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+        },
+        "useGradient": {
+            "type": "boolean",
+            "default": true
+        },
+        "textColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "headingColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "buttonBackgroundColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "buttonTextColor": {
+            "type": "string",
+            "default": "#333333"
+        },
+        "buttonHoverBackgroundColor": {
+            "type": "string",
+            "default": "#f0f0f0"
+        },
+        "buttonHoverTextColor": {
+            "type": "string",
+            "default": "#000000"
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "textdomain": "xgcta",
+    "editorScript": "file:../../../build/cta-inline/index.js",
+    "editorStyle": "file:../../../build/cta-inline/index.css",
+    "style": "file:../../../build/cta-inline/style-index.css"
+}

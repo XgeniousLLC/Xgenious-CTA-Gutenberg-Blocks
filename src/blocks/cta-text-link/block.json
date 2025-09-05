@@ -1,0 +1,135 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "xgenious/cta-text-link",
+    "version": "0.1.0",
+    "title": "Text Link CTA",
+    "category": "xgenious-blocks",
+    "icon": "editor-textcolor",
+    "description": "A text-based CTA block with multiple links and customizable styling",
+    "attributes": {
+        "title": {
+            "type": "string",
+            "default": "💡 Related: Launch Your On-Demand Platform"
+        },
+        "titleColor": {
+            "type": "string",
+            "default": "#333333"
+        },
+        "showIcon": {
+            "type": "boolean",
+            "default": true
+        },
+        "icon": {
+            "type": "string",
+            "default": "💡"
+        },
+        "description": {
+            "type": "string",
+            "default": "<p>The Middle East on-demand services market is worth <span class=\"xgcta-textlink-amount\">$20 billion</span> and growing. Don't wait for tomorrow's competition.</p>"
+        },
+        "descriptionColor": {
+            "type": "string",
+            "default": "#666666"
+        },
+        "highlightColor": {
+            "type": "string",
+            "default": "#667eea"
+        },
+        "links": {
+            "type": "array",
+            "default": [
+                {
+                    "text": "🚀 Start Your Platform Journey",
+                    "url": "#",
+                    "id": 1
+                },
+                {
+                    "text": "📱 Get Mobile Solutions",
+                    "url": "#",
+                    "id": 2
+                },
+                {
+                    "text": "💰 Explore Monetization",
+                    "url": "#",
+                    "id": 3
+                }
+            ]
+        },
+        "linkColor": {
+            "type": "string",
+            "default": "#667eea"
+        },
+        "linkHoverColor": {
+            "type": "string",
+            "default": "#764ba2"
+        },
+        "showArrows": {
+            "type": "boolean",
+            "default": true
+        },
+        "backgroundColor": {
+            "type": "string",
+            "default": "#f8f9fa"
+        },
+        "borderColor": {
+            "type": "string",
+            "default": "#667eea"
+        },
+        "borderWidth": {
+            "type": "number",
+            "default": 4
+        },
+        "borderPosition": {
+            "type": "string",
+            "default": "left"
+        },
+        "paddingTop": {
+            "type": "number",
+            "default": 20
+        },
+        "paddingRight": {
+            "type": "number",
+            "default": 25
+        },
+        "paddingBottom": {
+            "type": "number",
+            "default": 20
+        },
+        "paddingLeft": {
+            "type": "number",
+            "default": 25
+        },
+        "marginTop": {
+            "type": "number",
+            "default": 40
+        },
+        "marginBottom": {
+            "type": "number",
+            "default": 40
+        },
+        "linksLayout": {
+            "type": "string",
+            "default": "horizontal"
+        },
+        "linksGap": {
+            "type": "number",
+            "default": 20
+        },
+        "fontSize": {
+            "type": "number",
+            "default": 15
+        },
+        "titleFontSize": {
+            "type": "number",
+            "default": 18
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "textdomain": "xgcta",
+    "editorScript": "file:../../../build/cta-text-link/index.js",
+    "editorStyle": "file:../../../build/cta-text-link/index.css",
+    "style": "file:../../../build/cta-text-link/style-index.css"
+}

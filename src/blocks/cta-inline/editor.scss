@@ -1,0 +1,71 @@
+.wp-block-xgenious-cta-inline {
+    .cta-inline-box {
+        border: 2px dashed #ddd;
+        position: relative;
+        
+        &:hover {
+            border-color: #999;
+        }
+        
+        .cta-content {
+            .cta-title {
+                border: 1px dashed transparent;
+                padding: 4px;
+                
+                &:hover, &:focus {
+                    border-color: #007cba;
+                    background: rgba(0, 124, 186, 0.1);
+                }
+            }
+            
+            .cta-description {
+                border: 1px dashed transparent;
+                padding: 4px;
+                
+                &:hover, &:focus {
+                    border-color: #007cba;
+                    background: rgba(0, 124, 186, 0.1);
+                }
+            }
+        }
+        
+        .cta-buttons {
+            .cta-button {
+                pointer-events: none;
+                position: relative;
+                
+                &::after {
+                    content: '✏️ Click to edit in sidebar';
+                    position: absolute;
+                    top: -25px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    background: #333;
+                    color: white;
+                    padding: 2px 6px;
+                    border-radius: 3px;
+                    font-size: 10px;
+                    white-space: nowrap;
+                    opacity: 0;
+                    transition: opacity 0.3s;
+                    pointer-events: none;
+                }
+                
+                &:hover::after {
+                    opacity: 1;
+                }
+            }
+        }
+    }
+    
+    // Inspector controls styling
+    .components-panel__body {
+        .components-color-palette {
+            margin-bottom: 15px;
+        }
+        
+        .components-gradient-picker {
+            margin-bottom: 15px;
+        }
+    }
+}

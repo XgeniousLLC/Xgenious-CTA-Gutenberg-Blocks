@@ -1,0 +1,335 @@
+// Editor-specific styles for CTA Testimonial block
+.wp-block-xgenious-cta-testimonial {
+    .xgcta-testimonial-container {
+        border: 2px dashed #ddd;
+        position: relative;
+        
+        &:hover {
+            border-color: #999;
+        }
+        
+        // Editor-specific hover states for editable elements
+        .xgcta-testimonial-quote-text {
+            border: 1px dashed transparent;
+            padding: 4px;
+            border-radius: 2px;
+            
+            &:hover, &:focus {
+                border-color: #007cba;
+                background: rgba(0, 124, 186, 0.1);
+            }
+        }
+        
+        .xgcta-testimonial-cta-title {
+            border: 1px dashed transparent;
+            padding: 4px;
+            border-radius: 2px;
+            
+            &:hover, &:focus {
+                border-color: #007cba;
+                background: rgba(0, 124, 186, 0.1);
+            }
+        }
+        
+        .xgcta-testimonial-cta-description {
+            border: 1px dashed transparent;
+            padding: 4px;
+            border-radius: 2px;
+            
+            &:hover, &:focus {
+                border-color: #007cba;
+                background: rgba(0, 124, 186, 0.1);
+            }
+        }
+        
+        // Buttons in editor should not be clickable
+        .xgcta-testimonial-btn {
+            pointer-events: none;
+            position: relative;
+            
+            &::after {
+                content: '✏️ Edit in sidebar';
+                position: absolute;
+                top: -25px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: #333;
+                color: white;
+                padding: 2px 6px;
+                border-radius: 3px;
+                font-size: 10px;
+                white-space: nowrap;
+                opacity: 0;
+                transition: opacity 0.3s;
+                pointer-events: none;
+                z-index: 10;
+                font-weight: normal;
+            }
+            
+            &:hover::after {
+                opacity: 1;
+            }
+        }
+        
+        // Visual indicator for alignment
+        &::before {
+            content: attr(data-align);
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            background: rgba(0, 124, 186, 0.8);
+            color: white;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 10px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+            z-index: 5;
+        }
+        
+        &:hover::before {
+            opacity: 1;
+        }
+        
+        // Section labels
+        .xgcta-testimonial-quote-section {
+            position: relative;
+            
+            &::before {
+                content: 'Testimonial';
+                position: absolute;
+                top: -15px;
+                left: 0;
+                font-size: 10px;
+                color: #666;
+                background: white;
+                padding: 0 4px;
+                opacity: 0;
+                transition: opacity 0.3s;
+            }
+            
+            &:hover::before {
+                opacity: 1;
+            }
+        }
+        
+        .xgcta-testimonial-cta-section {
+            position: relative;
+            
+            &::before {
+                content: 'Call to Action';
+                position: absolute;
+                top: -15px;
+                left: 0;
+                font-size: 10px;
+                color: #666;
+                background: white;
+                padding: 0 4px;
+                opacity: 0;
+                transition: opacity 0.3s;
+            }
+            
+            &:hover::before {
+                opacity: 1;
+            }
+        }
+        
+        // Avatar hover effect
+        .xgcta-testimonial-avatar {
+            border: 1px dashed transparent;
+            padding: 2px;
+            border-radius: 50%;
+            
+            &:hover {
+                border-color: #007cba;
+                background: rgba(0, 124, 186, 0.1);
+            }
+        }
+        
+        // Author info hover effects
+        .xgcta-testimonial-author-info {
+            .xgcta-testimonial-author-name,
+            .xgcta-testimonial-author-title {
+                border: 1px dashed transparent;
+                padding: 2px;
+                border-radius: 2px;
+                
+                &:hover {
+                    border-color: #007cba;
+                    background: rgba(0, 124, 186, 0.1);
+                }
+            }
+        }
+        
+        // Quote icon hover effect
+        .xgcta-testimonial-quote-icon {
+            border: 1px dashed transparent;
+            padding: 4px;
+            border-radius: 4px;
+            
+            &:hover {
+                border-color: #007cba;
+                background: rgba(0, 124, 186, 0.1);
+            }
+        }
+    }
+    
+    // Inspector controls styling
+    .components-panel__body {
+        .components-color-palette {
+            margin-bottom: 15px;
+        }
+        
+        .components-gradient-picker {
+            margin-bottom: 15px;
+        }
+        
+        .components-range-control {
+            margin-bottom: 15px;
+        }
+        
+        // Media upload styling
+        .components-button {
+            &.is-secondary {
+                margin-bottom: 10px;
+            }
+        }
+        
+        // Avatar preview in sidebar
+        img[style*="width: 60px"] {
+            border: 2px solid #e1e3e6;
+            margin-bottom: 10px;
+        }
+        
+        // Spacing controls
+        .xgcta-spacing-control {
+            h4 {
+                margin: 15px 0 8px 0;
+                font-size: 13px;
+                font-weight: 600;
+                color: #1e1e1e;
+            }
+        }
+        
+        // Typography controls
+        .xgcta-typography-control {
+            h4 {
+                margin: 15px 0 8px 0;
+                font-size: 13px;
+                font-weight: 600;
+                color: #1e1e1e;
+            }
+        }
+        
+        // Visual settings preview
+        .xgcta-visual-preview {
+            display: flex;
+            gap: 10px;
+            margin: 10px 0;
+            
+            .preview-item {
+                flex: 1;
+                padding: 8px;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                text-align: center;
+                font-size: 12px;
+                cursor: pointer;
+                transition: all 0.3s;
+                
+                &:hover {
+                    border-color: #007cba;
+                    background: rgba(0, 124, 186, 0.1);
+                }
+                
+                &.active {
+                    border-color: #007cba;
+                    background: #007cba;
+                    color: white;
+                }
+            }
+        }
+    }
+}
+
+// Block inserter preview
+.block-editor-block-preview__content {
+    .wp-block-xgenious-cta-testimonial {
+        .xgcta-testimonial-container {
+            transform: scale(0.8);
+            transform-origin: top center;
+            margin: 10px 0;
+        }
+    }
+}
+
+// Alignment indicators
+.xgcta-testimonial-container {
+    // Content alignment indicators
+    &.xgcta-testimonial-align--left::after {
+        content: '⬅️';
+        position: absolute;
+        top: 50%;
+        left: -15px;
+        transform: translateY(-50%);
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+    
+    &.xgcta-testimonial-align--center::after {
+        content: '⬆️';
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+    
+    &.xgcta-testimonial-align--right::after {
+        content: '➡️';
+        position: absolute;
+        top: 50%;
+        right: -15px;
+        transform: translateY(-50%);
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+    
+    &:hover::after {
+        opacity: 0.7;
+    }
+}
+
+// Loading state for gradient picker
+.components-gradient-picker {
+    .components-circular-option-picker__dropdown-content {
+        max-height: 200px;
+        overflow-y: auto;
+    }
+}
+
+// Button group styling in editor
+.xgcta-testimonial-buttons {
+    position: relative;
+    
+    &::before {
+        content: 'Buttons';
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 10px;
+        color: #666;
+        background: white;
+        padding: 0 4px;
+        opacity: 0;
+        transition: opacity 0.3s;
+        white-space: nowrap;
+    }
+    
+    &:hover::before {
+        opacity: 1;
+    }
+}

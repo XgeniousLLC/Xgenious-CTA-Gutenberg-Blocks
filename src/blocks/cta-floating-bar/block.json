@@ -1,0 +1,173 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "xgenious/cta-floating-bar",
+    "version": "0.1.0",
+    "title": "Floating Bar CTA",
+    "category": "xgenious-blocks",
+    "icon": "align-center",
+    "description": "A floating bar CTA with side-by-side content and action buttons",
+    "attributes": {
+        "showEmoji": {
+            "type": "boolean",
+            "default": true
+        },
+        "emoji": {
+            "type": "string",
+            "default": "🎯"
+        },
+        "emojiSize": {
+            "type": "number",
+            "default": 24
+        },
+        "title": {
+            "type": "string",
+            "default": "Ready for the <span class=\"xgcta-floatingbar-highlight\">$20 Billion</span> Opportunity?"
+        },
+        "titleColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "titleFontSize": {
+            "type": "number",
+            "default": 18
+        },
+        "highlightColor": {
+            "type": "string",
+            "default": "#f39c12"
+        },
+        "description": {
+            "type": "string",
+            "default": "<p>Launch your on-demand platform today. The platforms launching now will dominate tomorrow.</p>"
+        },
+        "descriptionColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "descriptionFontSize": {
+            "type": "number",
+            "default": 14
+        },
+        "descriptionOpacity": {
+            "type": "number",
+            "default": 0.9
+        },
+        "buttons": {
+            "type": "array",
+            "default": [
+                {
+                    "text": "Start Journey",
+                    "url": "#",
+                    "id": 1
+                },
+                {
+                    "text": "Learn More", 
+                    "url": "#",
+                    "id": 2
+                }
+            ]
+        },
+        "buttonBackgroundColor": {
+            "type": "string",
+            "default": "#f39c12"
+        },
+        "buttonTextColor": {
+            "type": "string",
+            "default": "#2c3e50"
+        },
+        "buttonHoverBackgroundColor": {
+            "type": "string",
+            "default": "#e67e22"
+        },
+        "buttonHoverTextColor": {
+            "type": "string",
+            "default": "#2c3e50"
+        },
+        "buttonFontSize": {
+            "type": "number",
+            "default": 14
+        },
+        "buttonPadding": {
+            "type": "object",
+            "default": {
+                "top": 10,
+                "right": 20,
+                "bottom": 10,
+                "left": 20
+            }
+        },
+        "buttonBorderRadius": {
+            "type": "number",
+            "default": 4
+        },
+        "buttonGap": {
+            "type": "number",
+            "default": 10
+        },
+        "backgroundColor": {
+            "type": "string",
+            "default": "#2c3e50"
+        },
+        "backgroundGradient": {
+            "type": "string",
+            "default": "linear-gradient(135deg, #2c3e50 0%, #3498db 100%)"
+        },
+        "useGradient": {
+            "type": "boolean",
+            "default": false
+        },
+        "containerPadding": {
+            "type": "object",
+            "default": {
+                "top": 20,
+                "right": 20,
+                "bottom": 20,
+                "left": 20
+            }
+        },
+        "containerMargin": {
+            "type": "object",
+            "default": {
+                "top": 40,
+                "right": -20,
+                "bottom": 40,
+                "left": -20
+            }
+        },
+        "contentGap": {
+            "type": "number",
+            "default": 20
+        },
+        "layout": {
+            "type": "string",
+            "default": "horizontal"
+        },
+        "contentAlignment": {
+            "type": "string",
+            "default": "left"
+        },
+        "buttonAlignment": {
+            "type": "string",
+            "default": "right"
+        },
+        "contentMinWidth": {
+            "type": "number",
+            "default": 300
+        },
+        "mobileLayout": {
+            "type": "string",
+            "default": "stacked"
+        },
+        "mobileAlignment": {
+            "type": "string",
+            "default": "center"
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "textdomain": "xgcta",
+    "editorScript": "file:../../../build/cta-floating-bar/index.js",
+    "editorStyle": "file:../../../build/cta-floating-bar/index.css",
+    "style": "file:../../../build/cta-floating-bar/style-index.css"
+}

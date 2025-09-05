@@ -1,0 +1,13 @@
+{
+  "name": "xgcta-blocks",
+  "version": "1.0.0",
+  "description": "XG CTA Blocks for WordPress Gutenberg",
+  "scripts": {
+    "build": "wp-scripts build src/blocks/cta-inline/index.js --output-path=build/cta-inline && wp-scripts build src/blocks/cta-sidebar/index.js --output-path=build/cta-sidebar && wp-scripts build src/blocks/cta-text-link/index.js --output-path=build/cta-text-link && wp-scripts build src/blocks/cta-newsletter/index.js --output-path=build/cta-newsletter && wp-scripts build src/blocks/cta-floating-bar/index.js --output-path=build/cta-floating-bar && wp-scripts build src/blocks/cta-testimonial/index.js --output-path=build/cta-testimonial && wp-scripts build src/blocks/cta-problem-solution/index.js --output-path=build/cta-problem-solution",
+    "start": "wp-scripts start src/blocks/cta-inline/index.js --output-path=build/cta-inline",
+    "start:sidebar": "wp-scripts start src/blocks/cta-sidebar/index.js --output-path=build/cta-sidebar"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^26.19.0"
+  }
+}

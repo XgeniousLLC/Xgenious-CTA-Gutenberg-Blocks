@@ -1,0 +1,418 @@
+// Editor-specific styles for CTA Problem Solution block
+.wp-block-xgenious-cta-problem-solution {
+    .xgcta-problemsolution-container {
+        border: 2px dashed #ddd;
+        position: relative;
+        
+        &:hover {
+            border-color: #999;
+        }
+        
+        // Editor-specific hover states for editable elements
+        .xgcta-problemsolution-problem-title,
+        .xgcta-problemsolution-solution-title {
+            border: 1px dashed transparent;
+            padding: 4px;
+            border-radius: 2px;
+            
+            &:hover, &:focus {
+                border-color: #007cba;
+                background: rgba(0, 124, 186, 0.1);
+            }
+        }
+        
+        .xgcta-problemsolution-cta-title,
+        .xgcta-problemsolution-cta-description {
+            border: 1px dashed transparent;
+            padding: 4px;
+            border-radius: 2px;
+            
+            &:hover, &:focus {
+                border-color: #007cba;
+                background: rgba(0, 124, 186, 0.1);
+            }
+        }
+        
+        // Buttons in editor should not be clickable
+        .xgcta-problemsolution-btn {
+            pointer-events: none;
+            position: relative;
+            
+            &::after {
+                content: '✏️ Edit in sidebar';
+                position: absolute;
+                top: -25px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: #333;
+                color: white;
+                padding: 2px 6px;
+                border-radius: 3px;
+                font-size: 10px;
+                white-space: nowrap;
+                opacity: 0;
+                transition: opacity 0.3s;
+                pointer-events: none;
+                z-index: 10;
+                font-weight: normal;
+            }
+            
+            &:hover::after {
+                opacity: 1;
+            }
+        }
+        
+        // Visual indicator for layout
+        &::before {
+            content: attr(data-layout);
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            background: rgba(0, 124, 186, 0.8);
+            color: white;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 10px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+            z-index: 5;
+        }
+        
+        &:hover::before {
+            opacity: 1;
+        }
+        
+        // Section labels
+        .xgcta-problemsolution-problem-section {
+            position: relative;
+            
+            &::before {
+                content: 'Problem Section';
+                position: absolute;
+                top: -15px;
+                left: 0;
+                font-size: 10px;
+                color: #ff6b6b;
+                background: white;
+                padding: 0 4px;
+                opacity: 0;
+                transition: opacity 0.3s;
+                font-weight: 600;
+            }
+            
+            &:hover::before {
+                opacity: 1;
+            }
+        }
+        
+        .xgcta-problemsolution-solution-section {
+            position: relative;
+            
+            &::before {
+                content: 'Solution Section';
+                position: absolute;
+                top: -15px;
+                right: 0;
+                font-size: 10px;
+                color: #4caf50;
+                background: white;
+                padding: 0 4px;
+                opacity: 0;
+                transition: opacity 0.3s;
+                font-weight: 600;
+            }
+            
+            &:hover::before {
+                opacity: 1;
+            }
+        }
+        
+        .xgcta-problemsolution-action-area {
+            position: relative;
+            
+            &::before {
+                content: 'Call to Action';
+                position: absolute;
+                top: -15px;
+                left: 50%;
+                transform: translateX(-50%);
+                font-size: 10px;
+                color: #667eea;
+                background: white;
+                padding: 0 4px;
+                opacity: 0;
+                transition: opacity 0.3s;
+                font-weight: 600;
+                white-space: nowrap;
+            }
+            
+            &:hover::before {
+                opacity: 1;
+            }
+        }
+        
+        // Grid visual indicators
+        .xgcta-problemsolution-grid {
+            position: relative;
+            
+            &::after {
+                content: '';
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width: 2px;
+                height: 60%;
+                background: rgba(0, 124, 186, 0.3);
+                opacity: 0;
+                transition: opacity 0.3s;
+                pointer-events: none;
+            }
+            
+            &:hover::after {
+                opacity: 1;
+            }
+        }
+        
+        // Problem and solution item hover effects
+        .xgcta-problemsolution-problem-item,
+        .xgcta-problemsolution-solution-item {
+            padding: 2px 4px;
+            border-radius: 2px;
+            transition: background 0.2s;
+            
+            &:hover {
+                background: rgba(0, 124, 186, 0.05);
+            }
+        }
+        
+        // Icon hover effects
+        .xgcta-problemsolution-icon {
+            padding: 2px;
+            border-radius: 2px;
+            transition: background 0.2s;
+            
+            &:hover {
+                background: rgba(0, 124, 186, 0.1);
+            }
+        }
+    }
+    
+    // Inspector controls styling
+    .components-panel__body {
+        .components-color-palette {
+            margin-bottom: 15px;
+        }
+        
+        .components-gradient-picker {
+            margin-bottom: 15px;
+        }
+        
+        .components-range-control {
+            margin-bottom: 15px;
+        }
+        
+        // Item management styling
+        .xgcta-item-controls {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 10px;
+            align-items: center;
+            
+            .components-text-control__input {
+                flex: 1;
+            }
+            
+            .components-button {
+                &.is-destructive {
+                    min-width: 30px;
+                    padding: 8px;
+                }
+            }
+        }
+        
+        // Add button styling
+        .components-button {
+            &.is-secondary {
+                margin-bottom: 15px;
+            }
+        }
+        
+        // Spacing controls
+        .xgcta-spacing-control {
+            h4 {
+                margin: 15px 0 8px 0;
+                font-size: 13px;
+                font-weight: 600;
+                color: #1e1e1e;
+            }
+        }
+        
+        // Typography controls
+        .xgcta-typography-control {
+            h4 {
+                margin: 15px 0 8px 0;
+                font-size: 13px;
+                font-weight: 600;
+                color: #1e1e1e;
+            }
+        }
+        
+        // Layout preview
+        .xgcta-layout-preview {
+            display: flex;
+            gap: 10px;
+            margin: 10px 0;
+            
+            .preview-item {
+                flex: 1;
+                padding: 8px;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                text-align: center;
+                font-size: 12px;
+                cursor: pointer;
+                transition: all 0.3s;
+                
+                &:hover {
+                    border-color: #007cba;
+                    background: rgba(0, 124, 186, 0.1);
+                }
+                
+                &.active {
+                    border-color: #007cba;
+                    background: #007cba;
+                    color: white;
+                }
+            }
+        }
+    }
+}
+
+// Block inserter preview
+.block-editor-block-preview__content {
+    .wp-block-xgenious-cta-problem-solution {
+        .xgcta-problemsolution-container {
+            transform: scale(0.8);
+            transform-origin: top center;
+            margin: 10px 0;
+        }
+    }
+}
+
+// Alignment indicators
+.xgcta-problemsolution-container {
+    // Content alignment indicators
+    &.xgcta-problemsolution-align--left::after {
+        content: '⬅️';
+        position: absolute;
+        top: 50%;
+        left: -15px;
+        transform: translateY(-50%);
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+    
+    &.xgcta-problemsolution-align--center::after {
+        content: '⬆️';
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+    
+    &.xgcta-problemsolution-align--right::after {
+        content: '➡️';
+        position: absolute;
+        top: 50%;
+        right: -15px;
+        transform: translateY(-50%);
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+    
+    &:hover::after {
+        opacity: 0.7;
+    }
+}
+
+// Loading state for gradient picker
+.components-gradient-picker {
+    .components-circular-option-picker__dropdown-content {
+        max-height: 200px;
+        overflow-y: auto;
+    }
+}
+
+// Button group styling in editor
+.xgcta-problemsolution-btn-group {
+    position: relative;
+    
+    &::before {
+        content: 'Buttons';
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 10px;
+        color: #667eea;
+        background: white;
+        padding: 0 4px;
+        opacity: 0;
+        transition: opacity 0.3s;
+        white-space: nowrap;
+        font-weight: 600;
+    }
+    
+    &:hover::before {
+        opacity: 1;
+    }
+}
+
+// Layout specific styles
+.xgcta-problemsolution-layout--vertical {
+    .xgcta-problemsolution-grid::after {
+        width: 60%;
+        height: 2px;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(90deg);
+    }
+}
+
+// Border style indicators
+.xgcta-problemsolution-problem-section,
+.xgcta-problemsolution-solution-section {
+    &::after {
+        position: absolute;
+        bottom: 5px;
+        left: 5px;
+        font-size: 8px;
+        color: rgba(0, 0, 0, 0.5);
+        background: rgba(255, 255, 255, 0.8);
+        padding: 1px 3px;
+        border-radius: 2px;
+        opacity: 0;
+        transition: opacity 0.3s;
+        pointer-events: none;
+    }
+    
+    &:hover::after {
+        opacity: 1;
+    }
+    
+    &[style*="border-style: solid"]::after {
+        content: 'solid';
+    }
+    
+    &[style*="border-style: dashed"]::after {
+        content: 'dashed';
+    }
+    
+    &[style*="border-style: dotted"]::after {
+        content: 'dotted';
+    }
+}

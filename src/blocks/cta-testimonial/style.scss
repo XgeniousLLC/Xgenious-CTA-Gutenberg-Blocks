@@ -1,0 +1,235 @@
+// CTA Testimonial Block - Frontend Styles
+// Scoped with xgcta- prefix to prevent theme conflicts
+
+.xgcta-testimonial {
+    // Reset any theme defaults that might interfere
+    * {
+        box-sizing: border-box;
+    }
+    
+    // Base container styles
+    padding: 30px;
+    border-radius: 12px;
+    background: #f9f9f9;
+    margin: 20px 0;
+    position: relative;
+    
+    // Override theme blockquote styles completely
+    .xgcta-testimonial-quote {
+        border: none !important;
+        border-left: none !important;
+        padding: 0 !important;
+        margin: 0 0 20px 0 !important;
+        background: none !important;
+        quotes: none !important;
+        font-style: italic;
+        font-size: 18px;
+        color: #333333;
+        line-height: 1.6;
+        position: relative;
+        
+        // Remove any theme-added pseudo elements
+        &::before,
+        &::after {
+            content: none !important;
+            display: none !important;
+        }
+        
+        // Remove any theme cite styles
+        cite {
+            display: none !important;
+        }
+        
+        // Ensure paragraphs inside don't inherit theme styles
+        p {
+            border: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            background: none !important;
+            font-style: inherit !important;
+            color: inherit !important;
+            quotes: none !important;
+        }
+    }
+    
+    // Quote icon
+    .xgcta-testimonial-icon {
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 24px;
+    }
+    
+    // Author section
+    .xgcta-testimonial-author {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin: 20px 0;
+        
+        .xgcta-testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+        
+        .xgcta-testimonial-author-info {
+            flex: 1;
+            
+            .xgcta-testimonial-author-name {
+                font-weight: bold;
+                margin: 0 !important;
+                padding: 0 !important;
+                color: #666666;
+                font-size: 14px;
+                line-height: 1.3;
+            }
+            
+            .xgcta-testimonial-author-title {
+                margin: 0 !important;
+                padding: 0 !important;
+                color: #666666;
+                font-size: 12px;
+                opacity: 0.8;
+                line-height: 1.3;
+            }
+        }
+    }
+    
+    // CTA section
+    .xgcta-testimonial-cta {
+        margin-top: 20px;
+        
+        .xgcta-testimonial-cta-button {
+            display: inline-block !important;
+            padding: 12px 24px;
+            background-color: #667eea;
+            color: #ffffff !important;
+            text-decoration: none !important;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            line-height: 1.4;
+            
+            // Override any theme link styles
+            &:hover,
+            &:focus,
+            &:active,
+            &:visited {
+                color: #ffffff !important;
+                text-decoration: none !important;
+                opacity: 0.9;
+                transform: translateY(-1px);
+            }
+        }
+    }
+    
+    // Alignment classes
+    &.xgcta-testimonial-left {
+        text-align: left;
+        
+        .xgcta-testimonial-author {
+            justify-content: flex-start;
+        }
+        
+        .xgcta-testimonial-cta {
+            text-align: left;
+        }
+    }
+    
+    &.xgcta-testimonial-center {
+        text-align: center;
+        
+        .xgcta-testimonial-author {
+            justify-content: center;
+        }
+        
+        .xgcta-testimonial-cta {
+            text-align: center;
+        }
+    }
+    
+    &.xgcta-testimonial-right {
+        text-align: right;
+        
+        .xgcta-testimonial-author {
+            justify-content: flex-end;
+            flex-direction: row-reverse;
+            
+            .xgcta-testimonial-author-info {
+                text-align: right;
+            }
+        }
+        
+        .xgcta-testimonial-cta {
+            text-align: right;
+        }
+    }
+}
+
+// WordPress block wrapper
+.wp-block-xgenious-cta-testimonial {
+    // Remove any default WordPress block margins/padding that might interfere
+    margin: 0;
+    padding: 0;
+    
+    // Ensure our styles take precedence over theme styles
+    .xgcta-testimonial {
+        // All styles defined above
+        position: relative;
+        z-index: 1;
+    }
+}
+
+// Additional specificity to override stubborn theme styles
+body .wp-block-xgenious-cta-testimonial .xgcta-testimonial {
+    .xgcta-testimonial-quote {
+        border: none !important;
+        border-left: none !important;
+        padding-left: 0 !important;
+        margin-left: 0 !important;
+        background: transparent !important;
+        
+        &::before,
+        &::after {
+            display: none !important;
+            content: none !important;
+        }
+    }
+    
+    .xgcta-testimonial-cta-button {
+        display: inline-block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+}
+
+// Mobile responsive
+@media (max-width: 768px) {
+    .xgcta-testimonial {
+        padding: 20px;
+        
+        .xgcta-testimonial-quote {
+            font-size: 16px !important;
+        }
+        
+        .xgcta-testimonial-author {
+            flex-direction: column;
+            text-align: center;
+            gap: 10px;
+            
+            .xgcta-testimonial-author-info {
+                text-align: center;
+            }
+        }
+        
+        .xgcta-testimonial-cta-button {
+            padding: 10px 20px;
+            font-size: 13px;
+        }
+    }
+}

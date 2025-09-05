@@ -1,0 +1,147 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "xgenious/cta-problem-solution",
+  "version": "0.1.0",
+  "title": "CTA Problem Solution",
+  "category": "xgenious-blocks",
+  "icon": "columns",
+  "description": "A comparison block showcasing problems vs solutions with call-to-action.",
+  "attributes": {
+    "problemTitle": {
+      "type": "string",
+      "default": "❌ Without Our Solution"
+    },
+    "solutionTitle": {
+      "type": "string",
+      "default": "✅ With Our Solution"
+    },
+    "problemItems": {
+      "type": "array",
+      "default": ["Wasted time on manual processes", "Lack of integration between tools", "Difficulty tracking performance"]
+    },
+    "solutionItems": {
+      "type": "array",
+      "default": ["Automated workflows save hours", "Seamless integration with all tools", "Real-time analytics and insights"]
+    },
+    "ctaTitle": {
+      "type": "string",
+      "default": "Ready to get started?"
+    },
+    "ctaText": {
+      "type": "string",
+      "default": "Get Started Today"
+    },
+    "ctaUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "showCTA": {
+      "type": "boolean",
+      "default": true
+    },
+    "titleColor": {
+      "type": "string",
+      "default": "#333333"
+    },
+    "problemTitleColor": {
+      "type": "string",
+      "default": "#ff6b6b"
+    },
+    "solutionTitleColor": {
+      "type": "string",
+      "default": "#4caf50"
+    },
+    "problemItemColor": {
+      "type": "string",
+      "default": "#555555"
+    },
+    "solutionItemColor": {
+      "type": "string",
+      "default": "#555555"
+    },
+    "ctaColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "ctaBackgroundColor": {
+      "type": "string",
+      "default": "#667eea"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "linear-gradient(to right, #f5f7fa 0%, #c3cfe2 100%)"
+    },
+    "backgroundGradient": {
+      "type": "string",
+      "default": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+    },
+    "useGradient": {
+      "type": "boolean",
+      "default": true
+    },
+    "problemBackgroundColor": {
+      "type": "string",
+      "default": "rgba(255, 107, 107, 0.1)"
+    },
+    "solutionBackgroundColor": {
+      "type": "string",
+      "default": "rgba(76, 175, 80, 0.1)"
+    },
+    "problemBorderColor": {
+      "type": "string",
+      "default": "#ff6b6b"
+    },
+    "solutionBorderColor": {
+      "type": "string",
+      "default": "#4caf50"
+    },
+    "borderRadius": {
+      "type": "number",
+      "default": 12
+    },
+    "padding": {
+      "type": "number",
+      "default": 20
+    },
+    "titleFontSize": {
+      "type": "number",
+      "default": 24
+    },
+    "subtitleFontSize": {
+      "type": "number",
+      "default": 18
+    },
+    "itemFontSize": {
+      "type": "number",
+      "default": 14
+    },
+    "ctaBorderRadius": {
+      "type": "number",
+      "default": 8
+    },
+    "layout": {
+      "type": "string",
+      "default": "sidebyside"
+    },
+    "problemIcon": {
+      "type": "string",
+      "default": "❌"
+    },
+    "solutionIcon": {
+      "type": "string",
+      "default": "✅"
+    },
+    "showIcons": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "textdomain": "xgcta",
+  "editorScript": "file:../../../build/cta-problem-solution/index.js",
+  "editorStyle": "file:../../../build/cta-problem-solution/index.css",
+  "style": "file:../../../build/cta-problem-solution/style-index.css"
+}
